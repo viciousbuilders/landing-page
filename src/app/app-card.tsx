@@ -10,8 +10,6 @@ export default function AppCard({ app, index }: AppCardProps) {
   return (
     <a
       href={app.href}
-      target="_blank"
-      rel="noopener noreferrer"
       aria-label={`Open ${app.name}`}
       className={`project-card animate-fade-up delay-${(index % 5) + 2} group`}
     >

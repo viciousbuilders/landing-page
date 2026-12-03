@@ -35,12 +35,8 @@ export default function StillPage() {
           </div>
           <h1>A little less distraction.</h1>
           <p className={styles.description}>
-            Keep distractions blocked. Let study sites open for breaks.
-            Grow a virtual garden as you focus.
-          </p>
-          <p className={styles.persistence}>
-            One Touch ID approval covers a whole focus cycle. Always blocked
-            groups stay on throughout, even when Still is closed.
+            Block distracting websites, take regular breaks, and grow
+            a little garden as you focus.
           </p>
           <div className={styles.actions}>
             <a href={release} aria-describedby="still-requirements" className={styles.primary}>
@@ -52,32 +48,7 @@ export default function StillPage() {
               macOS 13+ · Apple silicon &amp; Intel
             </p>
           </div>
-          <details className={styles.details}>
-            <summary>Groups, breaks, and trees</summary>
-            <p>
-              Keep Facebook, TikTok, and Threads in Always blocked. Put
-              Instagram, LinkedIn, and X in Study. Choose 25/5 or 50/10
-              focus cycles, and Still handles the breaks. Each 25 recorded
-              focus minutes grows a virtual tree; partial progress carries over.
-            </p>
-            <p>
-              Touch ID uses your Mac password as a fallback. Administrator
-              setup is required once; Macs without Touch ID use administrator
-              approval. Your garden stays on this Mac.
-            </p>
-          </details>
-          <details className={styles.details}>
-            <summary>How blocking works</summary>
-            <p>
-              Still blocks listed domains and their www versions using your
-              Mac’s hosts file and firewall, including existing connections to
-              blocked servers. Already downloaded content can remain visible.
-              Add other subdomains separately. Shared server addresses can
-              affect other websites, and VPNs, proxies, or different DNS
-              results can bypass the block.
-            </p>
-            <a href={`${source}#blocking-behavior`}>Read about blocking ↗</a>
-          </details>
+          <a href={`${source}#readme`} className={styles.guide}>Setup &amp; usage guide ↗</a>
         </div>
 
         <figure className={styles.preview}>

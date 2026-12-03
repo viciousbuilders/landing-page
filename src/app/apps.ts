@@ -77,17 +77,6 @@ export const apps: App[] = [
     builders: ["nguyenhoangminh1106"],
   },
   {
-    name: "Scaffold",
-    category: "Mac app · Learning",
-    image: "/project-screenshots/scaffold-landing.png",
-    imageAlt: "Scaffold landing page with its practice workspace preview",
-    description:
-      "Practise coding, math and quant questions in a local workspace, with hints from your own AI CLI.",
-    href: "/scaffold",
-    domain: "viciousbuilders.com/scaffold",
-    builders: ["Theskrtnerd"],
-  },
-  {
     name: "Still",
     category: "Mac app · Productivity",
     image: "/project-screenshots/still-focus-landing.png",

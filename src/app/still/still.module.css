@@ -15,7 +15,7 @@
   color-scheme: light;
   font-family: var(--font-geist-sans), system-ui, sans-serif;
 }
-.page a:focus-visible, .page summary:focus-visible {
+.page a:focus-visible {
   outline: 2px solid var(--green);
   outline-offset: 5px;
 }
@@ -73,13 +73,6 @@
   line-height: 1.7;
   text-wrap: pretty;
 }
-.persistence {
-  max-width: 36ch;
-  margin-top: 16px;
-  color: var(--soft);
-  font-size: 14px;
-  line-height: 1.7;
-}
 .actions { margin-top: 28px; }
 .primary {
   display: inline-flex;
@@ -103,28 +96,17 @@
   font-size: 12px;
   line-height: 1.6;
 }
-.details {
-  max-width: 40ch;
-  margin-top: 20px;
-  color: var(--soft);
-  font-size: 13px;
-  line-height: 1.7;
-}
-.details summary {
-  min-height: 44px;
-  padding-block: 10px;
-  cursor: pointer;
-  color: var(--green);
-}
-.details p { margin-top: 4px; }
-.details a {
+.guide {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  margin-top: 2px;
   color: var(--green);
+  font-size: 12px;
   text-decoration: underline;
   text-underline-offset: 4px;
 }
+.guide:hover { color: var(--green-hover); }
 .preview { width: 100%; max-width: 380px; }
 .preview img {
   display: block;
@@ -155,7 +137,7 @@
   text-decoration: underline;
   text-underline-offset: 4px;
 }
-/* Fit the closed overview on laptop screens; expanded details can grow normally. */
+/* Keep the download and native preview comfortably in view on laptops. */
 @media (min-width: 900px) {
   .nav { padding-block: 8px; }
   .main {
@@ -168,11 +150,8 @@
   .lockup span { font-size: 32px; }
   .copy h1 { font-size: clamp(40px, 4vw, 48px); }
   .description { margin-top: 16px; font-size: 16px; line-height: 1.6; }
-  .persistence { margin-top: 12px; line-height: 1.6; }
   .actions { margin-top: 20px; }
   .requirements { margin-top: 8px; }
-  .details { margin-top: 8px; }
-  .details + .details { margin-top: 0; }
   .preview { display: flex; justify-content: flex-end; }
   .preview img {
     width: auto;
